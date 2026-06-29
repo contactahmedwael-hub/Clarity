@@ -1,0 +1,586 @@
+* {
+  font-family: "Inter", sans-serif;
+}
+.gradient-orange {
+  background: linear-gradient(to right, #e7560c, #c6430c);
+  background-clip: text;
+  color: transparent;
+}
+.bg-gradient-orange {
+  background: linear-gradient(to right, #e7560c, #c6430c);
+}
+.bg-orange {
+  background-color: #bf450b;
+}
+.medium-pad {
+  padding: 10px 20px;
+}
+nav .container-fluid {
+  padding: 0 30px;
+}
+.nav-link {
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.nav-item a {
+  transition: all 0.3s ease;
+  align-items: center;
+}
+.nav-item a:hover {
+  color: #e7560c;
+}
+.nav-link.active {
+  color: #e7560c !important;
+}
+.nav-link {
+  position: relative;
+}
+nav .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background-color: #e7560c;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease-in;
+}
+nav .nav-link.active::before {
+  transform: scaleX(1);
+}
+#signin {
+  padding: 0px 39px;
+  color: #4f5253;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+#signin:hover {
+  color: #e7560c;
+}
+.gradorangebutton {
+  font-weight: 600;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+.gradorangebutton:hover {
+  box-shadow: 0 2px 8px 1px #ca8563;
+}
+.gradorangebutton2 {
+  transition: all 0.3s ease;
+}
+.gradorangebutton2:hover {
+  box-shadow: 0 4px 8px 1px #ca8563;
+  transform: translateY(-6px);
+}
+.bg-light-orange {
+  background: linear-gradient(to bottom, #fff9f1, #fffcf9);
+}
+.caption {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  display: inline-block;
+  padding: 8px 20px;
+  color: #eb580c;
+  background-color: #fce9db;
+  border-radius: 20px;
+}
+.gradient-dark-orange {
+  background: linear-gradient(
+    to right,
+    rgb(113, 55, 30),
+    #f15507,
+    rgb(113, 55, 30) 70%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.header-wrapper h1 span {
+  font-size: 60px;
+  line-height: 75px;
+  font-weight: 900;
+}
+.gradient-peach {
+  background: linear-gradient(to right, #fa8f3a, #eb5a0e);
+  background-clip: text;
+  color: transparent;
+}
+#watchdemo {
+  margin-top: 20px;
+  padding: 17px 43px;
+  border: 1px solid gray;
+  color: #4f5253;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+#watchdemo:hover {
+  color: #eb5a0e;
+  border: 1px solid #eb5a0e;
+}
+.orange {
+  color: #ea580c;
+}
+.darkorange {
+  color: #7c2d12;
+}
+.image-stack {
+  position: relative;
+  width: 80%;
+}
+.floatingbg {
+  position: absolute;
+  inset: 0;
+  background: #fbd0b3;
+  border-radius: 26px;
+  transform: rotate(3deg);
+  z-index: 1;
+}
+.imgwrap {
+  position: relative;
+  z-index: 2;
+  background-color: #fff;
+  padding: 30px;
+}
+.imgwrap img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+.floating-badge {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 24px;
+  z-index: 3;
+  padding: 24px;
+}
+.badge-right {
+  top: -1.5rem;
+  right: -1.5rem;
+}
+.badge-left {
+  bottom: -1.5rem;
+  left: -1.5rem;
+}
+.section-title h2,
+h3,
+h4,
+h6 {
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 900;
+}
+.faq-title h5 {
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 900;
+}
+.contact-title {
+  font-size: 72px;
+  line-height: 72px;
+  font-weight: 900;
+}
+.pad-icon {
+  padding: 20px 32px;
+}
+.unpad {
+  padding: 0;
+}
+.bg-gradient-peach {
+  background: linear-gradient(to right, #fa8f3a, #d5530d);
+}
+.bg-gradient-peach-rev {
+  background: linear-gradient(to right, #b3480e, #fa8f3a);
+}
+.bg-gradient-peach-tricolor {
+  background: linear-gradient(to right, #e3540c, #c2410c, #fa913b);
+}
+.gradient-peach-tricolor {
+  background: linear-gradient(to right, #e3540c, #c2410c, #fa913b);
+  background-clip: text;
+  color: transparent;
+}
+i.fa-solid {
+  margin: 0;
+}
+.bg-gradient-dark-orange {
+  background: linear-gradient(to right, rgb(168, 67, 24), #ea6928);
+}
+.cards-wrapper .card {
+  border: 1px solid rgb(240, 236, 226);
+  transition: all 0.4s ease;
+}
+.cards-wrapper .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(170, 130, 70, 0.181);
+}
+.tab-content .cards-wrapper .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(10, 10, 10, 0.09);
+}
+.cards-wrapper button {
+  transition: all 0.4s ease;
+}
+.cards-wrapper button:hover {
+  color: #a44222;
+}
+.cards-wrapper i {
+  transition: all 0.4s ease;
+}
+.cards-wrapper .card:hover i {
+  transform: scale(1.12);
+}
+.tab-content .cards-wrapper .card:hover i {
+  transform: scale(1);
+}
+.cards-wrapper button i {
+  transition: all 0.4s ease;
+}
+.cards-wrapper .card:hover button i {
+  transform: translateX(8px);
+}
+.darkgray {
+  color: #4a5565;
+}
+.gray {
+  color: rgb(144, 142, 142);
+}
+.tabtitle p {
+  font-size: 18px;
+  line-height: 28px;
+}
+.tab-caption {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 20px;
+}
+.brand-text {
+  width: 4rem;
+  padding: 20px 32px;
+}
+/* Colors for every tab*/
+/* i know this isn't the best way possible to name the color tags but it just will make it easier for me to put them on the tabs */
+
+/* Same as Python,React Native , Microsoft Azure , Docker,PostgreSQL */
+.reactbg {
+  background-color: #2b7fff;
+}
+.react {
+  background-color: #e5f0fe;
+}
+.reactcaps {
+  background-color: #dbeafe;
+  color: #193cba;
+}
+.pythonbg {
+  background-color: #155dfc;
+  /* same as docker */
+}
+
+/* Same as IOS NATIVE, ci/cd pipeline */
+.nextbg {
+  background-color: #000000;
+}
+.next {
+  background-color: #f7f8f9;
+}
+.nextcaps {
+  background-color: #f3f4f6;
+  color: #1e2939;
+}
+.iosbg {
+  background-color: #364153;
+  /* same as ci/cd */
+}
+
+.nodebg {
+  background-color: #00a63e;
+}
+.node {
+  background-color: #e6fcee;
+}
+.nodecaps {
+  background-color: #dbfce7;
+  color: #246630;
+}
+
+/* same as Android Native ,MongoDB*/
+.vuebg {
+  background-color: #00c950;
+}
+.vue {
+  background-color: #eafdf0;
+}
+.vuecaps {
+  background-color: #dbfce7;
+  color: #016630;
+}
+.androidbg {
+  background-color: #00a63e;
+}
+.mongobg {
+  background-color: #008235;
+}
+
+/* same as PWA ,Amazon aws */
+.angularbg {
+  background-color: #ff6900;
+}
+.angular {
+  background-color: #fff3e3;
+}
+.angularcaps {
+  background-color: #ffedd4;
+  color: ##b82d00;
+}
+.pwabg {
+  background-color: #f54900;
+}
+
+/* same as flutter */
+.tailwindbg {
+  background-color: #00b8db;
+}
+.tailwind {
+  background-color: #dffcff;
+}
+.tailwindcaps {
+  background-color: #cefafe;
+  color: #215f78;
+}
+
+/* same as elasticsearch,kubernetes,xamarin,java */
+.vitebg {
+  background-color: #ad46ff;
+}
+.vite {
+  background-color: #f7f0ff;
+}
+.vitecaps {
+  background-color: #f3e8ff;
+  color: #6e11b2;
+}
+.javabg {
+  background-color: #9810fa;
+  /* same as xamarin */
+}
+
+/* same as google cloud */
+.golangbg {
+  background-color: #e7000b;
+}
+.golang {
+  background-color: #ffe5e5;
+}
+.golangcaps {
+  background-color: #ffe2e2;
+  color: #a51f1f;
+}
+
+/* same as GraphQL */
+.netbg {
+  background-color: #4f39f6;
+}
+.net {
+  background-color: #e9eeff;
+}
+.netcaps {
+  background-color: #e0e7ff;
+  color: #372aac;
+}
+
+.rubybg {
+  background-color: #009689;
+}
+.ruby {
+  background-color: #e4fcf7;
+}
+.rubycaps {
+  background-color: #cbfbf1;
+  color: #005f5a;
+}
+
+.redisbg {
+  background-color: #c10007;
+}
+.redis {
+  background-color: #feeaea;
+}
+.rediscaps {
+  background-color: #ffe2e2;
+  color: #9f0712;
+}
+
+.mysqlbg {
+  background-color: #d08700;
+}
+.mysql {
+  background-color: #fefbd6;
+}
+.mysqlcaps {
+  background-color: #fef9c2;
+  color: #894b00;
+}
+#myTab.nav-tabs {
+  border-bottom: 1px solid #e9ecef;
+}
+#myTab.nav-tabs .nav-link {
+  border: none;
+  border-color: transparent;
+  color: #495057;
+  transition: all 0.5s ease;
+}
+#myTab.nav-tabs .nav-link:hover {
+  color: #e85d28;
+  border-bottom: 3px solid #e85d28;
+}
+#myTab.nav-tabs .nav-link.active {
+  color: #e85d28;
+  border-bottom: 3px solid #e85d28;
+}
+.quotes {
+  color: #eb580c;
+  background-color: #fce9db;
+}
+.pad-small-icon {
+  font-size: 10px;
+  padding: 3px 8px;
+  background-color: #ea580c;
+}
+.font-size-small {
+  font-size: 13px;
+}
+.high-pad {
+  padding: 0 9rem;
+}
+.avatar-wrap {
+  width: 75px;
+  height: 75px;
+  border: 1px solid rgba(205, 136, 71, 0.715);
+  border-radius: 50%;
+}
+.verified-badge {
+  width: 22px;
+  height: 22px;
+  bottom: -2px;
+  right: -2px;
+  background-color: #e8590c;
+}
+.verified-badge i {
+  font-size: 10px;
+}
+.carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  border-radius: 100px;
+  background-color: #afafaf;
+  border: none;
+  transition:
+    width 0.3s ease,
+    background-color 0.3s ease;
+}
+.carousel-indicators [data-bs-target]:hover {
+  width: 30px;
+  background-color: #e8895e;
+}
+.carousel-indicators [data-bs-target].active {
+  width: 8px;
+  background-color: #e8590c;
+}
+.faq-accordion {
+  transition: all 0.3s ease;
+}
+.faq-accordion .accordion-item {
+  border: 1px solid #eee;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+.faq-accordion .accordion-item:hover {
+  border-color: #d48f5d7e;
+}
+.faq-accordion .accordion-button {
+  padding: 20px 24px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+/* عملت research  عليها */
+.faq-accordion .accordion-button:not(.collapsed) {
+  background-color: #fff;
+  color: #7a2e12;
+}
+.pad-card {
+  border-radius: 1rem !important;
+}
+.form-bg-color {
+  background-color: #f3f4f6;
+}
+.form-control::placeholder,
+.form-select {
+  color: #6c757d;
+}
+.budget-option {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+.sidebar-icon-box {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+}
+/* learnt about it from bootstrap documentation */
+.form-control:focus,
+.form-select:focus {
+  background-color: white;
+  border-color: #e7560c;
+  box-shadow: 0 0 0 4px #ff6a0041;
+}
+input:focus {
+  box-shadow: none;
+  border: none;
+}
+.btn-check:checked + .budget-option {
+  border-color: #d35400;
+  background-color: rgba(211, 84, 0, 0.05);
+  color: #d35400;
+}
+.form-check-input:checked {
+  background-color: #e8590c;
+  color: white;
+  box-shadow: none;
+  border: none;
+}
+.form-check-input:focus {
+  box-shadow: none;
+  border: none;
+}
+.footer-icon {
+  width: 44px;
+  height: 44px;
+  background-color: #f1f3f5;
+  border-radius: 9px;
+  color: #495057;
+  transition: background-color 0.3s ease;
+}
+.footer-icon:hover {
+  background-color: #e7560c;
+  color: white;
+}
+/* media query */
+@media (min-width: 576px) and (max-width: 756px) {
+.stats{
+  display: none;
+}
+}
